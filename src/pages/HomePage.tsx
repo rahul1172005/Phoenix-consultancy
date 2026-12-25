@@ -468,6 +468,11 @@ export const HomePage: React.FC = () => {
       ============================================================ */}
       <section className="bg-[#0F172A] text-white py-16 sm:py-26">
         <div className="max-w-[920px] mx-auto px-4 sm:px-6 text-center space-y-6 sm:space-y-7">
+          <img
+            src="/images/phoenix-emblem.png"
+            alt="Phoenix Education Consultancy"
+            className="h-16 sm:h-20 w-auto mx-auto object-contain"
+          />
           <h2 className="font-display text-[32px] sm:text-[50px] lg:text-[62px] font-light leading-[1.08]">
             Take the <span className="text-[#FCD34D]">first step</span> towards your dream Tamil
             Nadu college

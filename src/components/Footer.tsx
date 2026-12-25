@@ -12,7 +12,7 @@ export const Footer: React.FC = () => {
             {/* Col 1: Brand + pill social links */}
             <div className="sm:col-span-2 lg:col-span-4 space-y-5">
               <Link to="/" className="inline-block">
-                <PhoenixLogo darkText />
+                <PhoenixLogo variant="stacked" size="md" />
               </Link>
               <p className="text-[14.5px] sm:text-[15px] leading-relaxed text-[#475569] max-w-[340px]">
                 Phoenix Education Consultancy is Tamil Nadu’s trusted higher education partner,
